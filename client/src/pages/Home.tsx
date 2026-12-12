@@ -508,13 +508,14 @@ function Home() {
             <h1>O que está impedindo seu negócio de <em>avançar?</em></h1>
             <p className="lead-copy">Responda algumas perguntas sobre sua empresa e receba uma visão inicial dos seus principais gargalos, prioridades e oportunidades.</p>
             <div className="landing-actions">
-              <button className="primary-btn large" onClick={() => { setStarted(true); window.scrollTo({ top: 0 }); }}><span>Começar meu diagnóstico</span><ArrowRight size={19} /></button>
+              <button data-cta="principal" className="primary-btn large" onClick={() => { setStarted(true); window.scrollTo({ top: 0 }); }}><span>Começar meu diagnóstico</span><ArrowRight size={19} /></button>
               <span className="micro-copy"><Clock3 size={15} /> Leva aproximadamente 3–5 minutos</span>
             </div>
             <div className="trust-row"><span><CheckCircle2 size={17} /> Gratuito</span><span><CheckCircle2 size={17} /> Feito para o seu momento</span><span><CheckCircle2 size={17} /> Resultado imediato</span></div>
           </div>
           <div className="landing-visual">
             <div className="visual-grid" />
+            <svg className="radar-rings" viewBox="0 0 200 200" aria-hidden="true"><circle cx="100" cy="100" r="92" /><circle cx="100" cy="100" r="64" /><circle cx="100" cy="100" r="36" /><polygon points="100,28 158,72 142,150 72,162 42,92" /></svg>
             <div className="orbit orbit-one" /><div className="orbit orbit-two" />
             <div className="insight-card insight-main"><div className="card-topline"><span className="tiny-label">SUA LEITURA INICIAL</span><span className="live-dot" /></div><div className="score-preview"><strong>01</strong><span>diagnóstico<br />personalizado</span></div><div className="mini-bars"><i /><i /><i /><i /></div><p>Clareza transforma intenção em movimento.</p></div>
             <div className="insight-card insight-float"><Target size={18} /><span>Mapeie seu<br /><b>gargalo central</b></span></div>

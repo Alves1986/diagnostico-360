@@ -1,0 +1,11 @@
+{"itens":[
+ {"id":"nivel","pontos":3,"evidencia":"prints depois/360-dobra.png: h1 75px desktop apertado, card em órbita, atmosfera navy/azul; sem foto/moldura premium (produto, polish) — metade"},
+ {"id":"hero-frase","pontos":4,"evidencia":"h1 'O que está impedindo seu negócio de avançar?' — curta, pergunta do visitante, CTA 'Começar meu diagnóstico' na dobra 360px"},
+ {"id":"roteiro","pontos":3,"evidencia":"entrada -> 11 etapas -> resultado, função única por tela, CTA em cada etapa"},
+ {"id":"metafora","pontos":3,"evidencia":"painel em órbita + barras de sinal + radar SVG adicionado; score como leitura do instrumento — chicote/ficha.md"},
+ {"id":"composicao","pontos":2,"evidencia":"chicote/composicao.md + medidas (geral/medio); eixo 4/4 medido"},
+ {"id":"costuras","pontos":2,"evidencia":"atmosfera 6/6 existente, topbar e rodapé do fluxo mantidos com alvos 44px"},
+ {"id":"copy","pontos":2,"evidencia":"copy existente intacta, nada inventado, botões dizem a ação"},
+ {"id":"publico","pontos":2,"evidencia":"zoom liberado, inputs 16px, contraste 76/76, alvo 44px, reduced-motion existente — relatorio depois"},
+ {"id":"imagem","pontos":2,"evidencia":"og.svg + favicon.svg em código, radar SVG na primeira tela; prompt PNG em chicote/prompts.md"}
+]}
